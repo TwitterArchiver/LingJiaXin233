@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1857802986837172224",
+    "conversation_id": "2104686040883634507",
+    "created_at": "2026-09-28T22:50:13.000Z",
+    "display_text_range": [
+      16,
+      205
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T23:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104705263521738925"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1703381250206007296",
+          "start": 0,
+          "username": "monetization_x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104705263521738925",
+    "in_reply_to_user_id": "1703381250206007296",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104686040883634507",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@monetization_x Sir, what do you think of the people who can't appeal for the monetization suspension in the previous old plan? Is it possible for them to join the creator's original rewards in the future?"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 476,
+        "media_key": "3_2104686038572486656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTVYzQzWUAARCfF.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1857802986837172224",
+        "conversation_id": "2104686040883634507",
+        "created_at": "2026-09-28T22:50:13.000Z",
+        "display_text_range": [
+          16,
+          205
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T23:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104705263521738925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1703381250206007296",
+              "start": 0,
+              "username": "monetization_x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104705263521738925",
+        "in_reply_to_user_id": "1703381250206007296",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104686040883634507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@monetization_x Sir, what do you think of the people who can't appeal for the monetization suspension in the previous old plan? Is it possible for them to join the creator's original rewards in the future?"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104686038572486656"
+          ]
+        },
+        "author_id": "1703381250206007296",
+        "conversation_id": "2104686040883634507",
+        "created_at": "2026-09-28T21:33:49.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T22:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104686040883634507"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MIAB1IZG3",
+              "end": 120,
+              "expanded_url": "https://x.com/monetization_x/status/2104686040883634507/photo/1",
+              "media_key": "3_2104686038572486656",
+              "start": 97,
+              "url": "https://t.co/2MIAB1IZG3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104686040883634507",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2104686038572486656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3439,
+          "like_count": 71,
+          "quote_count": 1,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Your active followers percentage is more important than you think if you’re trying to earn on X. https://t.co/2MIAB1IZG3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-11-16T15:08:51.000Z",
+        "description": "name：Sonora//Apple lover//from China mainland//Gender Studies//“Stay hungry，stay thirsty”—Steve Jobs//she/her/they/them🏳️‍⚧️🍥🏳️‍🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sonora233.cn",
+                "end": 23,
+                "expanded_url": "http://sonora233.cn",
+                "start": 0,
+                "url": "https://t.co/ZNjGnQNCmQ"
+              }
+            ]
+          }
+        },
+        "id": "1857802986837172224",
+        "is_identity_verified": true,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2104705263521738925",
+        "name": "凌嘉欣",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1857802986837172224/1780658606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968775914713661440/O7ZDUmJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11914,
+          "following_count": 1111,
+          "like_count": 21062,
+          "listed_count": 22,
+          "media_count": 3295,
+          "tweet_count": 7120
+        },
+        "url": "https://t.co/ZNjGnQNCmQ",
+        "username": "LingJiaXin233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-17T12:12:05.000Z",
+        "description": "Teaching creators how to make money on X with original content rewards, subscriptions, tips, and more. Subscribe to learn how to earn more.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/monetizationco…",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/monetizationcoach/extras",
+                "start": 0,
+                "url": "https://t.co/3L7SrTqiGg"
+              }
+            ]
+          }
+        },
+        "id": "1703381250206007296",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2104686040883634507",
+        "name": "Monetization Coach",
+        "pinned_tweet_id": "2104033173948477786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1703381250206007296/1769780682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1703382292645740544/gal6SU8t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52396,
+          "following_count": 10496,
+          "like_count": 212560,
+          "listed_count": 360,
+          "media_count": 4389,
+          "tweet_count": 76497
+        },
+        "url": "https://t.co/3L7SrTqiGg",
+        "username": "monetization_x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
